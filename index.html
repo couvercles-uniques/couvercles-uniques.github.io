@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les couvercles uniques</title>
+<meta name="description" content="Proposition citoyenne : quelques formats communs pour les boîtes de conservation alimentaire en Europe, comme l'USB-C pour les chargeurs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 14h20v10a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z' fill='%23f6b98a'/%3E%3Crect x='4' y='6' width='24' height='3.5' rx='1.75' fill='%2317876d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="gPlastic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd8b8"/><stop offset="1" stop-color="#f6b98a"/></linearGradient>
+  <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f3f7" stop-opacity=".95"/><stop offset="1" stop-color="#b9dbe6" stop-opacity=".9"/></linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9ced3"/><stop offset=".5" stop-color="#eef0f2"/><stop offset="1" stop-color="#b5bcc3"/></linearGradient>
+  <linearGradient id="hPlastic" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffdcbf"/><stop offset=".55" stop-color="#f8bf92"/><stop offset="1" stop-color="#e38f55"/></linearGradient>
+  <linearGradient id="hGlass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef8fb" stop-opacity=".55"/><stop offset=".6" stop-color="#cfe7ef" stop-opacity=".5"/><stop offset="1" stop-color="#9cc8d8" stop-opacity=".65"/></linearGradient>
+  <linearGradient id="hSteel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cdd2d6"/><stop offset=".3" stop-color="#f1f3f4"/><stop offset=".7" stop-color="#c3c9ce"/><stop offset="1" stop-color="#959da4"/></linearGradient>
+  <linearGradient id="hLid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b9677"/><stop offset=".6" stop-color="#17876d"/><stop offset="1" stop-color="#0e5e4d"/></linearGradient>
+  <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#5b676c"/></marker>
+  <marker id="arrS" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#0f6553"/></marker>
+</defs></svg>
+
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 14h20v10a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z" fill="var(--box)"/><rect x="4" y="6" width="24" height="3.5" rx="1.75" fill="var(--teal)"/></svg><span data-i18n="brand">Les couvercles uniques</span></a>
+  <nav aria-label="Navigation">
+    <a href="#probleme" data-i18n="nav_problem">Le problème</a>
+    <a href="#idee" data-i18n="nav_idea">L'idée</a>
+    <a href="#hauteur" data-i18n="nav_height">Tous les volumes</a>
+    <a href="#textes" data-i18n="nav_texts">Les textes</a>
+    <a href="#avis" data-i18n="nav_survey">Votre avis</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow" data-i18n="eyebrow">Proposition citoyenne européenne</p>
+    <h1 data-i18n="hero_title">La fin des boîtes alimentaires sans couvercle compatible</h1>
+    <p class="lead" data-i18n="hero_lead">Qui n'a pas un tiroir plein de boîtes alimentaires et de couvercles dont la majorité ne sont pas compatibles ? Nous proposons quelques formats communs pour les boîtes de conservation alimentaire en Europe, comme l'USB-C pour les chargeurs. Si un couvercle se perd, n'importe quel couvercle du même format le remplace. La boîte reste en service : moins de boîtes jetées, moins de plastique produit.</p>
+    <div class="cta">
+      <a class="btn primary" href="#avis" data-i18n="cta_survey">Répondre au questionnaire (1 min)</a>
+      <a class="btn ghost" href="#idee" data-i18n="cta_idea">Voir l'idée</a>
+    </div>
+  </div>
+
+  <figure class="stage" id="stage">
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-a" aria-selected="true" data-scene="a" data-i18n="tab_today">Aujourd'hui</button>
+      <button type="button" role="tab" id="tab-b" aria-selected="false" data-scene="b" data-i18n="tab_tomorrow">Avec des formats communs</button>
+    </div>
+
+    <svg id="scene-a" class="scene" viewBox="0 60 800 280" role="img" aria-labelledby="cap"></svg>
+
+    <svg id="scene-b" class="scene" viewBox="0 60 800 280" role="img" aria-labelledby="cap" hidden></svg>
+
+    <figcaption>
+      <p id="cap" class="caption" aria-live="polite">&nbsp;</p>
+      <button type="button" class="replay" id="replay" data-i18n="replay">Rejouer</button>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- PROBLEM -->
+<section id="probleme" class="band">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="pb_title">Le tiroir à couvercles</h2>
+      <p data-i18n="pb_p1">Chaque marque a ses propres dimensions, et souvent chaque gamme d'une même marque. Un couvercle perdu, cassé ou déformé au lave-vaisselle rend sa boîte presque inutile.</p>
+      <p data-i18n="pb_p2">La boîte finit souvent à la poubelle en bon état, et on rachète un lot complet.</p>
+    </div>
+    <div class="figures" id="figures">
+      <!-- filled by figures in app.js -->
+    </div>
+  </div>
+</section>
+
+<!-- IDEA -->
+<section id="idee" class="wrap">
+  <h2 data-i18n="idea_title">Trois formats communs</h2>
+  <div class="two">
+    <div>
+      <p data-i18n="idea_p1">Un format est défini par deux choses : les dimensions du bord, vu de dessus, et le profil qui reçoit le couvercle. Un couvercle d'un format ferme toutes les boîtes de ce format, de toute marque et de tout matériau : plastique, verre, inox.</p>
+      <p class="scope" data-i18n="idea_scope">Seules les boîtes de conservation des aliments sont concernées.</p>
+      <p data-i18n="idea_p2">La hauteur, les matériaux, les couleurs, le système de fermeture et le prix restent au choix des fabricants.</p>
+      <p><span data-i18n="idea_ikea">IKEA ferme déjà ses boîtes de 1 litre en plastique et en verre avec le même couvercle.</span> <a href="https://www.ikea.com/ie/en/p/ikea-365-food-container-with-lid-rectangular-glass-plastic-s89269071/" data-i18n="idea_ikea_src">Voir le produit</a></p>
+      <p class="note" data-i18n="idea_note">Proposition de départ, ouverte à discussion. UE-1 est un carré de 8,1 cm et UE-2 un carré de 16,2 cm. La longueur de UE-3 vaut les deux côtés réunis. Les trois formats se rangent ensemble sans place perdue, et les carrés se ferment dans n'importe quel sens.</p>
+      <ul class="legend">
+        <li><span class="sw f1"></span><b>UE-1</b> 81 × 81 mm</li>
+        <li><span class="sw f2"></span><b>UE-2</b> 162 × 162 mm</li>
+        <li><span class="sw f3"></span><b>UE-3</b> 243 × 162 mm</li>
+      </ul>
+    </div>
+    <figure class="tray">
+      <svg viewBox="-10 -10 506 400" role="img" aria-label="UE-1, UE-2, UE-3">
+        <rect x="0" y="0" width="486" height="324" rx="16" class="tray-bg"/>
+        <g class="tile f3"><rect x="2" y="2" width="240" height="159" rx="14"/><text x="122" y="83">UE-3</text></g>
+        <g class="tile f3"><rect x="244" y="2" width="240" height="159" rx="14"/><text x="364" y="83">UE-3</text></g>
+        <g class="tile f2"><rect x="2" y="163" width="159" height="159" rx="14"/><text x="81.5" y="244">UE-2</text></g>
+        <g class="tile f1"><rect x="163" y="163" width="79" height="78" rx="14"/><text x="202.5" y="203">UE-1</text></g>
+        <g class="tile f1"><rect x="244" y="163" width="79" height="78" rx="14"/><text x="283.5" y="203">UE-1</text></g>
+        <g class="tile f1"><rect x="163" y="243" width="79" height="79" rx="14"/><text x="202.5" y="284">UE-1</text></g>
+        <g class="tile f1"><rect x="244" y="243" width="79" height="79" rx="14"/><text x="283.5" y="284">UE-1</text></g>
+        <g class="tile f2"><rect x="325" y="163" width="159" height="159" rx="14"/><text x="404.5" y="244">UE-2</text></g>
+        <text x="243" y="364" class="dim" data-i18n="tray_caption">48,6 × 32,4 cm, sans place perdue</text>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- HEIGHT -->
+<section id="hauteur" class="band alt">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="h_title">Trois couvercles, tous les volumes</h2>
+      <p data-i18n="h_p1">Un format fixe le bord. La boîte peut être basse pour une portion, ou haute pour une soupe. Le même couvercle ferme les deux.</p>
+      <p class="step" data-i18n="h_step1">1. Choisissez un couvercle</p>
+      <div class="fmt-pick" role="group" aria-label="Format">
+        <button type="button" data-fmt="0" aria-pressed="true">UE-1 <small>81 × 81</small></button>
+        <button type="button" data-fmt="1" aria-pressed="false">UE-2 <small>162 × 162</small></button>
+        <button type="button" data-fmt="2" aria-pressed="false">UE-3 <small>243 × 162</small></button>
+      </div>
+      <p class="step" data-i18n="h_step2">2. Réglez la hauteur de la boîte</p>
+      <label class="slider-label" for="hslider"><span data-i18n="h_label">Hauteur :</span> <output id="hval">6 cm</output></label>
+      <input type="range" id="hslider" min="30" max="140" step="5" value="60">
+      <p class="volume"><span data-i18n="h_vol">Contenance</span> ≈ <output id="vol">0,8 l</output></p>
+      <ul id="hranges" class="hranges"></ul>
+      <p class="note" data-i18n="h_note">Calcul indicatif : parois de 6 mm et fond de 8 mm supposés.</p>
+    </div>
+    <figure class="hfig">
+      <svg id="hsvg" viewBox="0 20 530 310" role="img" aria-label="">
+        <line x1="0" y1="280.5" x2="530" y2="280.5" class="floor"/>
+        <g id="hdraw"></g>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- CLOSURES -->
+<section id="fermetures" class="wrap">
+  <h2 data-i18n="cl_title">Plusieurs systèmes de fermeture</h2>
+  <p class="lead" data-i18n="cl_lead"></p>
+  <div class="cl-cards">
+    <figure class="cl-card"><svg class="cl-ill" data-cl="press" viewBox="30 40 94 60" role="img"></svg><figcaption><b data-i18n="cl_press_h"></b><span data-i18n="cl_press"></span></figcaption></figure>
+    <figure class="cl-card"><svg class="cl-ill" data-cl="clips" viewBox="30 40 94 60" role="img"></svg><figcaption><b data-i18n="cl_clips_h"></b><span data-i18n="cl_clips"></span></figcaption></figure>
+    <figure class="cl-card"><svg class="cl-ill" data-cl="glass" viewBox="30 40 94 60" role="img"></svg><figcaption><b data-i18n="cl_glass_h"></b><span data-i18n="cl_glass"></span></figcaption></figure>
+  </div>
+
+  <p class="note" data-i18n="cl_note"></p>
+</section>
+
+<!-- PRECEDENTS -->
+<section class="wrap">
+  <h2 data-i18n="pr_title">Des précédents</h2>
+  <div class="cards">
+    <article class="card">
+      <svg class="card-ill" viewBox="0 0 300 150" role="img" aria-label="Un seul câble USB-C pour un téléphone, un casque et un ordinateur">
+        <!-- chargeur et câble -->
+        <rect x="18" y="58" width="44" height="40" rx="8" fill="#fff" stroke="#c9bfae" stroke-width="2"/>
+        <rect x="28" y="50" width="5" height="10" rx="1.5" fill="#b5ada0"/><rect x="47" y="50" width="5" height="10" rx="1.5" fill="#b5ada0"/>
+        <path d="M62 78 C 92 78, 92 78, 104 78" fill="none" stroke="#1e2a2f" stroke-width="4" stroke-linecap="round"/>
+        <rect x="104" y="71" width="22" height="14" rx="4" fill="#1e2a2f"/>
+        <rect x="126" y="73.5" width="12" height="9" rx="4.5" fill="#aeb5bb"/>
+        <!-- liens vers les appareils -->
+        <path d="M140 78 C 165 78, 170 38, 188 38 M140 78 L 188 78 M140 78 C 165 78, 170 118, 188 118" fill="none" stroke="var(--teal)" stroke-width="2" stroke-dasharray="4 4"/>
+        <!-- téléphone -->
+        <rect x="196" y="14" width="26" height="46" rx="6" fill="#fff" stroke="#1e2a2f" stroke-width="2"/>
+        <rect x="201" y="20" width="16" height="30" rx="2" fill="#e2f2ec"/>
+        <rect x="204" y="55" width="10" height="3.5" rx="1.75" fill="#1e2a2f"/>
+        <!-- casque -->
+        <path d="M200 92 a 17 17 0 0 1 34 0" fill="none" stroke="#1e2a2f" stroke-width="3"/>
+        <rect x="195" y="86" width="10" height="16" rx="4" fill="#fff" stroke="#1e2a2f" stroke-width="2"/>
+        <rect x="229" y="86" width="10" height="16" rx="4" fill="#fff" stroke="#1e2a2f" stroke-width="2"/>
+        <rect x="231" y="104" width="6" height="2.5" rx="1.25" fill="#1e2a2f"/>
+        <!-- ordinateur -->
+        <rect x="200" y="114" width="46" height="26" rx="3" fill="#fff" stroke="#1e2a2f" stroke-width="2"/>
+        <rect x="205" y="118" width="36" height="18" rx="1" fill="#e2f2ec"/>
+        <path d="M192 142 h62" stroke="#1e2a2f" stroke-width="3" stroke-linecap="round"/>
+        <rect x="249" y="128" width="2.5" height="8" rx="1.25" fill="#1e2a2f"/>
+        <!-- ports identiques -->
+        <g class="ill-check"><circle cx="270" cy="38" r="9"/><path d="M265.5 38 l3 3 l6 -6.5"/></g>
+        <g class="ill-check"><circle cx="270" cy="94" r="9"/><path d="M265.5 94 l3 3 l6 -6.5"/></g>
+        <g class="ill-check"><circle cx="270" cy="128" r="9"/><path d="M265.5 128 l3 3 l6 -6.5"/></g>
+      </svg>
+      <h3>USB-C</h3>
+      <p data-i18n="pr_usbc">Depuis le 28 décembre 2024, les téléphones neufs vendus dans l'Union européenne se rechargent par un port USB-C. Un seul chargeur pour tous les appareils.</p>
+      <a href="https://eur-lex.europa.eu/eli/dir/2022/2380/oj" data-i18n="pr_usbc_src">Directive (UE) 2022/2380</a>
+      <a href="https://single-market-economy.ec.europa.eu/news/pullin-plug-consumer-frustration-and-e-waste-commission-proposes-common-charger-electronic-2021-09-23_en" data-i18n="pr_usbc_src2">Commission européenne, 2021</a>
+    </article>
+    <article class="card">
+      <svg class="card-ill" viewBox="0 0 300 150" role="img" aria-label="Bacs Gastronorm 1/3 et 1/6 dans un cadre 1/1">
+        <!-- cadre GN 1/1 : 530 × 325 mm, échelle 0,4 -->
+        <rect x="44" y="8" width="212" height="130" rx="6" fill="#d9d2c5"/>
+        <g stroke="rgba(30,42,47,.3)" stroke-width="1.5">
+          <rect x="46" y="10" width="69" height="126" rx="4" fill="#c9ced3"/><rect x="52" y="16" width="57" height="114" rx="3" fill="#e4572e" opacity=".85"/>
+          <rect x="116" y="10" width="69" height="126" rx="4" fill="#c9ced3"/><rect x="122" y="16" width="57" height="114" rx="3" fill="#8cbf5a"/>
+          <rect x="186" y="10" width="68" height="62" rx="4" fill="#c9ced3"/><rect x="192" y="16" width="56" height="50" rx="3" fill="#f2c14e"/>
+          <rect x="186" y="74" width="68" height="62" rx="4" fill="#c9ced3"/><rect x="192" y="80" width="56" height="50" rx="3" fill="#f4efe6"/>
+        </g>
+        <g class="ill-lab"><text x="80" y="77">1/3</text><text x="150" y="77">1/3</text><text x="220" y="45">1/6</text><text x="220" y="109">1/6</text></g>
+        <text x="150" y="148" class="ill-dim">GN 1/1 · 530 × 325 mm</text>
+      </svg>
+      <h3>Gastronorm</h3>
+      <p data-i18n="pr_gn">Créé en Suisse en 1964, norme européenne EN 631 depuis 1993. Dans les cuisines professionnelles, n'importe quel bac va dans n'importe quel four, chariot ou réfrigérateur.</p>
+      <a href="https://en.wikipedia.org/wiki/Gastronorm" data-i18n="pr_gn_src">Histoire du Gastronorm</a>
+    </article>
+    <article class="card">
+      <svg class="card-ill" viewBox="0 0 300 150" role="img" aria-label="Un règlement européen">
+        <rect x="104" y="12" width="92" height="122" rx="6" fill="#fff" stroke="#c9bfae" stroke-width="2"/>
+        <rect x="116" y="26" width="52" height="7" rx="3.5" fill="#1e2a2f"/>
+        <g fill="#e4dccf"><rect x="116" y="44" width="68" height="5" rx="2.5"/><rect x="116" y="56" width="60" height="5" rx="2.5"/><rect x="116" y="68" width="68" height="5" rx="2.5"/><rect x="116" y="80" width="48" height="5" rx="2.5"/><rect x="116" y="92" width="64" height="5" rx="2.5"/></g>
+        <circle cx="182" cy="114" r="20" fill="var(--teal)"/>
+        <text x="182" y="111" class="ill-stamp">2024/</text><text x="182" y="122" class="ill-stamp">1781</text>
+      </svg>
+      <h3 data-i18n="pr_how_t">Le cadre juridique</h3>
+      <p data-i18n="pr_how">Le règlement européen sur l'écoconception permet déjà à la Commission d'imposer des composants standard, par acte délégué. Une loi française seule entraverait la libre circulation des marchandises. La décision relève donc de l'Union.</p>
+      <a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj" data-i18n="pr_how_src">Règlement (UE) 2024/1781</a>
+    </article>
+  </div>
+</section>
+
+<!-- TEXTES -->
+<section id="textes" class="wrap texts">
+  <h2 data-i18n="tx_title">Les textes</h2>
+  <p class="lead" data-i18n="tx_intro">Deux textes, mis à jour le 24 novembre 2026.</p>
+  <div class="text-cards">
+    <article class="text-card">
+      <h3 data-i18n="tx_act_h">Projet d'acte délégué</h3>
+      <p data-i18n="tx_act_p"></p>
+      <p class="dl-links">
+        <a class="btn primary" href="docs/Projet-acte-delegue-formats-boites-alimentaires.pdf" data-i18n="tx_fr">Lire en français (PDF)</a>
+        <a class="btn ghost" href="docs/Draft-delegated-act-food-container-formats.pdf" data-i18n="tx_en">Read in English (PDF)</a>
+      </p>
+    </article>
+    <article class="text-card">
+      <h3 data-i18n="tx_pre_h">Proposition de résolution européenne</h3>
+      <p data-i18n="tx_pre_p"></p>
+      <p class="dl-links">
+        <a class="btn primary" href="docs/Proposition-resolution-europeenne-formats-boites-alimentaires.pdf" data-i18n="tx_fr">Lire en français (PDF)</a>
+      </p>
+    </article>
+  </div>
+</section>
+
+<!-- SURVEY -->
+<section id="avis" class="band survey-band">
+  <div class="wrap narrow">
+    <h2 data-i18n="sv_title">Le questionnaire</h2>
+    <p data-i18n="sv_intro">Anonyme, une minute. Nous n'avons trouvé aucune mesure du nombre de boîtes jetées faute de couvercle. Vos réponses donneront un premier chiffre à présenter aux élus.</p>
+    <form id="survey" novalidate>
+      <!-- questions rendered by app.js -->
+      <div id="questions"></div>
+      <button type="submit" class="btn primary" data-i18n="sv_submit">Envoyer mes réponses</button>
+      <p id="sv-error" class="error" hidden data-i18n="sv_error">L'envoi n'a pas abouti. Vérifiez votre connexion et réessayez.</p>
+      <p class="note" data-i18n="sv_privacy">Aucune donnée personnelle : ni nom, ni adresse email, ni cookie de suivi.</p>
+    </form>
+    <div id="thanks" class="thanks" hidden>
+      <h3 data-i18n="sv_thanks_t">Merci.</h3>
+      <p data-i18n="sv_thanks">Partagez la page pour que d'autres répondent aussi.</p>
+      <button type="button" class="btn ghost" id="share" data-i18n="share">Partager la page</button>
+    </div>
+    <div id="results" class="results" hidden>
+      <h3 data-i18n="res_title">Les réponses jusqu'ici</h3>
+      <p id="results-n" class="note"></p>
+      <div id="results-bars"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATUS -->
+<section class="wrap narrow status">
+  <h2 data-i18n="st_title">Où en est la proposition</h2>
+  <ol class="timeline">
+    <li><b data-i18n="st_1_d">Novembre 2026</b> <span data-i18n="st_1">Projet d'acte délégué et proposition de résolution européenne rédigés, puis envoyés à des parlementaires français et européens et à des associations.</span></li>
+    <li><b data-i18n="st_2_d">Prochaine étape</b> <span data-i18n="st_2">Trouver un député ou une sénatrice pour déposer la résolution, et un eurodéputé pour interroger la Commission.</span></li>
+  </ol>
+  <p class="docs"><a href="#textes" data-i18n="st_docs">Les textes complets sont plus haut, dans la section « Les textes ».</a></p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p><button type="button" class="btn ghost small" id="ct-open" data-i18n="ct_open">Nous contacter</button></p>
+  <p><a href="mailto:couverclesuniques@gmail.com">couverclesuniques@gmail.com</a></p>
+  <p data-i18n="foot">Proposition portée par le Collectif pour le couvercle unique. Code sous licence MIT, textes sous licence CC BY 4.0.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct-title">
+  <form id="ct-form" novalidate>
+    <h3 id="ct-title" data-i18n="ct_title">Nous écrire</h3>
+    <label for="ct-msg" data-i18n="ct_msg">Votre message</label>
+    <textarea id="ct-msg" rows="6" maxlength="2000" required></textarea>
+    <label for="ct-email" data-i18n="ct_email">Votre adresse email (facultatif)</label>
+    <input type="email" id="ct-email" maxlength="254" autocomplete="email">
+    <p class="hint" data-i18n="ct_email_hint">Seulement si vous attendez une réponse.</p>
+    <input type="text" id="ct-hp" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <p class="note" data-i18n="ct_privacy">Votre adresse sert uniquement à vous répondre. Elle n'est ni publiée ni transmise.</p>
+    <p class="error" id="ct-error" hidden></p>
+    <div class="ct-actions">
+      <button type="button" class="btn ghost" id="ct-close" data-i18n="ct_close">Fermer</button>
+      <button type="submit" class="btn primary" id="ct-send" data-i18n="ct_send">Envoyer</button>
+    </div>
+  </form>
+  <div id="ct-done" hidden>
+    <p data-i18n="ct_thanks">Message envoyé. Merci.</p>
+    <div class="ct-actions"><button type="button" class="btn ghost" id="ct-close2" data-i18n="ct_close">Fermer</button></div>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
