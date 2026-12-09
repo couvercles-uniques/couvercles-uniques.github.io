@@ -80,6 +80,10 @@ const T = {
     sv_thanks_t: "Merci.",
     sv_thanks: "Partagez la page pour que d'autres répondent aussi.",
     share: "Partager la page", copied: "Lien copié",
+    hp_title: "Aidez-nous à diffuser l'initiative",
+    hp_p1: "Partagez cette page et nos publications sur Instagram autour de vous.",
+    hp_p2: "Pour rejoindre le Collectif pour le couvercle unique, écrivez-nous à",
+    hp_ig: "Suivre sur Instagram", hp_join: "Rejoindre le collectif",
     st_title: "Où en est la proposition",
     st_1_d: "Novembre 2026",
     st_1: "Projet d'acte délégué et proposition de résolution européenne rédigés, puis envoyés à des parlementaires français et européens et à des associations.",
@@ -167,6 +171,10 @@ const T = {
     sv_thanks_t: "Thank you.",
     sv_thanks: "Share the page so that others answer too.",
     share: "Share the page", copied: "Link copied",
+    hp_title: "Help us spread the proposal",
+    hp_p1: "Share this page and our Instagram posts with people around you.",
+    hp_p2: "To join the Common Lid Collective, write to us at",
+    hp_ig: "Follow on Instagram", hp_join: "Join the collective",
     st_title: "Where the proposal stands",
     st_1_d: "November 2026",
     st_1: "Draft delegated act and European resolution written, then sent to French and European lawmakers and to NGOs.",
@@ -721,10 +729,10 @@ function renderResults() {
   }
 }
 
-$("share").addEventListener("click", async () => {
+for (const id of ["share", "share2"]) $(id).addEventListener("click", async () => {
   const url = location.href.split("#")[0];
   if (navigator.share) { try { await navigator.share({ title: t("title"), url }); return; } catch (e) { return; } }
-  try { await navigator.clipboard.writeText(url); $("share").textContent = t("copied"); } catch (e) {}
+  try { await navigator.clipboard.writeText(url); $(id).textContent = t("copied"); } catch (e) {}
 });
 
 applyLang();

@@ -250,3 +250,5 @@ input[type=range] { width: 100%; accent-color: var(--teal); height: 28px; }
 
 .foot .ig { display: inline-flex; vertical-align: middle; margin-left: .5rem; }
 .foot .ig:hover { color: var(--teal); }
+.help-band { background: #eef5f1; }
+.ig-btn { display: inline-flex; align-items: center; gap: .5rem; }
