@@ -247,3 +247,6 @@ input[type=range] { width: 100%; accent-color: var(--teal); height: 28px; }
 #contact .hint { margin: .3rem 0 0; font-size: .88rem; color: var(--muted); }
 #contact .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .ct-actions { display: flex; justify-content: flex-end; gap: .6rem; margin-top: 1rem; flex-wrap: wrap; }
+
+.foot .ig { display: inline-flex; vertical-align: middle; margin-left: .5rem; }
+.foot .ig:hover { color: var(--teal); }
