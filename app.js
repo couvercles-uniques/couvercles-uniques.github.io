@@ -97,8 +97,8 @@ const T = {
     litre: "l", cm: "cm", dk: "Je ne sais pas",
     q: [
       { id: "owned", text: "Combien de boîtes de conservation avez-vous chez vous, à peu près ?", opts: ["0 à 5", "6 à 10", "11 à 20", "21 à 40", "Plus de 40"] },
-      { id: "nolid", text: "Combien de vos boîtes n'ont aucun couvercle qui leur va, en ce moment ?", opts: ["0", "1 ou 2", "3 à 5", "6 à 10", "Plus de 10"] },
-      { id: "orphan", text: "Combien de couvercles sans boîte qui leur va ?", opts: ["0", "1 ou 2", "3 à 5", "6 à 10", "Plus de 10"] },
+      { id: "nolid", text: "Chez vous, combien de boîtes n'ont aucun couvercle qui leur va, en ce moment ?", opts: ["0", "1 ou 2", "3 à 5", "6 à 10", "Plus de 10"] },
+      { id: "orphan", text: "Et chez vous, combien de couvercles n'ont aucune boîte qui leur va ?", opts: ["0", "1 ou 2", "3 à 5", "6 à 10", "Plus de 10"] },
       { id: "thrown", text: "Combien de boîtes avez-vous jetées ces 12 derniers mois faute de couvercle ?", opts: ["0", "1 ou 2", "3 à 5", "6 à 10", "Plus de 10", "Je ne sais pas"] },
       { id: "shape", text: "Quelle forme préférez-vous ?", opts: ["Rectangulaire", "Carrée", "Ronde", "Peu importe"], shapes: true },
       { id: "support", text: "Êtes-vous favorable à des formats communs ?", opts: ["Oui", "Plutôt oui", "Plutôt non", "Non"] },
@@ -191,8 +191,8 @@ const T = {
     litre: "L", cm: "cm", dk: "Don't know",
     q: [
       { id: "owned", text: "Roughly how many food storage boxes do you have at home?", opts: ["0 to 5", "6 to 10", "11 to 20", "21 to 40", "More than 40"] },
-      { id: "nolid", text: "How many of your boxes have no lid that fits, right now?", opts: ["0", "1 or 2", "3 to 5", "6 to 10", "More than 10"] },
-      { id: "orphan", text: "How many lids have no box that fits?", opts: ["0", "1 or 2", "3 to 5", "6 to 10", "More than 10"] },
+      { id: "nolid", text: "At home, how many boxes have no lid that fits, right now?", opts: ["0", "1 or 2", "3 to 5", "6 to 10", "More than 10"] },
+      { id: "orphan", text: "And at home, how many lids have no box that fits?", opts: ["0", "1 or 2", "3 to 5", "6 to 10", "More than 10"] },
       { id: "thrown", text: "How many boxes did you throw away in the last 12 months for want of a lid?", opts: ["0", "1 or 2", "3 to 5", "6 to 10", "More than 10", "Don't know"] },
       { id: "shape", text: "Which shape do you prefer?", opts: ["Rectangular", "Square", "Round", "No preference"], shapes: true },
       { id: "support", text: "Do you support common formats?", opts: ["Yes", "Rather yes", "Rather no", "No"] },
@@ -540,19 +540,16 @@ const RICE = (() => {
 function closureSVG(kind) {
   const box = `${RICE}<path d="M70 100 V64 Q70 62 72 62 H88 Q90 62 90 64 V68 Q90 70 88 70 H80 Q78 70 78 72 V100 Z" class="cl-box"/>`;
   // chaque marque son épaisseur et sa couleur : la compatibilité ne tient qu'à la lèvre
-  const lidPlate = (y, h, cls) => `<rect x="20" y="${y}" width="74" height="${h}" rx="${R1(h / 2.4)}" class="${cls}"/>`;
   let lid = "";
   if (kind === "press") lid =
     // plastique souple qui épouse le bord : dessus de la paroi, face extérieure de la lèvre, et dessous
     `<path d="M20 58 H88 Q94 58 94 64 V70 Q94 74 90 74 H84 Q82 74 82 72 Q82 70 84 70 H88 Q90 70 90 68 V64 Q90 62 88 62 H20 Z" class="cl-lid press"/>`;
-  if (kind === "clips") lid = lidPlate(47, 9, "cl-lid clips") +
-    `<rect x="70" y="56" width="18" height="6" rx="3" class="cl-seal"/>` +
-    // charnière fine au bord du couvercle, clapet avec crochet sous la lèvre et ergot de préhension
-    `<path d="M94 51 q3 0 3 3" class="cl-hinge"/>
-     <path d="M92 56 H98 V84 l6 9 -3 2 -9 -9 V76 H82 V71 H92 Z" class="cl-clip"/>`;
+  if (kind === "clips") lid = `<rect x="70" y="56" width="18" height="6" rx="3" class="cl-seal"/>` +
+    // une seule pièce : plaque, charnière fine à droite, clapet avec crochet sous la lèvre et ergot de préhension
+    `<path d="M20 47 H90 Q93.4 47 93.9 50 H95 Q98 50 98 53 V84 L104 93 L101 95 L92 86 V76 H82 V71 H92 V58.5 H96.2 V53.4 Q96.2 51.8 94.6 51.8 H94 Q94 56 90 56 H20 Z" class="cl-lid clips"/>`;
   if (kind === "glass") lid = `<rect x="20" y="49" width="70" height="13" rx="2" class="cl-glass"/>` +
-    // attache en silicone souple : pince le bord du verre et passe sous la lèvre
-    `<path d="M86 50 Q86 48 88 48 H95 Q99 48 99 52 V71 Q99 75 95 75 H86 Q83 75 83 73 Q83 71 85 71 H89 Q91 71 91 69 V53 H88 Q86 53 86 51 Z" class="cl-band"/>`;
+    // attache en silicone souple : languette fine posée sur le verre, bande le long du chant, crochet sous la lèvre
+    `<path d="M79.1 48.3 A1 1 0 0 1 79.1 46.3 H92.5 Q96.5 46.3 96.5 50.3 V71 Q96.5 75 92.5 75 H85 A2 2 0 0 1 85 70.8 H88.7 Q90.7 70.8 90.7 68.8 V50.3 Q90.7 48.3 88.7 48.3 Z" class="cl-band"/>`;
   return box + lid;
 }
 function renderClosures() { document.querySelectorAll(".cl-ill").forEach(s => { s.innerHTML = closureSVG(s.dataset.cl); }); }
