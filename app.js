@@ -544,12 +544,15 @@ function closureSVG(kind) {
   if (kind === "press") lid =
     // plastique souple qui épouse le bord : dessus de la paroi, face extérieure de la lèvre, et dessous
     `<path d="M20 58 H88 Q94 58 94 64 V70 Q94 74 90 74 H84 Q82 74 82 72 Q82 70 84 70 H88 Q90 70 90 68 V64 Q90 62 88 62 H20 Z" class="cl-lid press"/>`;
-  if (kind === "clips") lid = `<rect x="70" y="56" width="18" height="6" rx="3" class="cl-seal"/>` +
-    // une seule pièce : plaque, charnière fine à droite, clapet avec crochet sous la lèvre et ergot de préhension
-    `<path d="M20 47 H90 Q93.4 47 93.9 50 H95 Q98 50 98 53 V84 L104 93 L101 95 L92 86 V76 H82 V71 H92 V58.5 H96.2 V53.4 Q96.2 51.8 94.6 51.8 H94 Q94 56 90 56 H20 Z" class="cl-lid clips"/>`;
-  if (kind === "glass") lid = `<rect x="20" y="49" width="70" height="13" rx="2" class="cl-glass"/>` +
+  // joint en trapèze, grand côté contre le couvercle
+  const seal = y => `<path d="M74 ${y} H86 L84 61.6 H76 Z" class="cl-seal"/>`;
+  if (kind === "clips") lid = seal(58.6) +
+    // une seule pièce : plaque, charnière fine à droite, clapet avec crochet sous la lèvre et ergot de préhension ;
+    // sous la plaque, deux petits rebords inclinés retiennent le joint
+    `<path d="M20 49.6 H90 Q93.4 49.6 93.9 52.6 H95 Q98 52.6 98 55.6 V84 L104 93 L101 95 L92 86 V76 H82 V71 H92 V61 H96.2 V56 Q96.2 54.4 94.6 54.4 H94 Q94 58.6 90 58.6 H88.4 V60.3 H85.3 L86.4 58.6 H73.6 L74.7 60.3 H71.6 V58.6 H20 Z" class="cl-lid clips"/>`;
+  if (kind === "glass") lid = seal(58.9) + `<rect x="20" y="47.5" width="70" height="11.4" rx="2" class="cl-glass"/>` +
     // attache en silicone souple : languette fine posée sur le verre, bande le long du chant, crochet sous la lèvre
-    `<path d="M79.1 48.3 A1 1 0 0 1 79.1 46.3 H92.5 Q96.5 46.3 96.5 50.3 V71 Q96.5 75 92.5 75 H85 A2 2 0 0 1 85 70.8 H88.7 Q90.7 70.8 90.7 68.8 V50.3 Q90.7 48.3 88.7 48.3 Z" class="cl-band"/>`;
+    `<path d="M79.1 46.8 A1 1 0 0 1 79.1 44.8 H92.5 Q96.5 44.8 96.5 48.8 V71 Q96.5 75 92.5 75 H85 A2 2 0 0 1 85 70.8 H88.7 Q90.7 70.8 90.7 68.8 V48.8 Q90.7 46.8 88.7 46.8 Z" class="cl-band"/>`;
   return box + lid;
 }
 function renderClosures() { document.querySelectorAll(".cl-ill").forEach(s => { s.innerHTML = closureSVG(s.dataset.cl); }); }
