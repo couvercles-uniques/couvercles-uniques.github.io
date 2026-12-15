@@ -139,7 +139,7 @@ input[type=range] { width: 100%; accent-color: var(--teal); height: 28px; }
 .hdim.strong { fill: var(--teal-dark); font-weight: 750; }
 
 /* cards */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
 @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
 .card { background: var(--paper); border-radius: var(--radius); padding: 1.4rem; border: 1px solid var(--line); box-shadow: var(--shadow); display: flex; flex-direction: column; }
 .card p { flex: 1; font-size: .97rem; }
