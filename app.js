@@ -14,7 +14,7 @@ const T = {
   fr: {
     title: "Les couvercles uniques",
     brand: "Les couvercles uniques",
-    tx_title: "Les textes", tx_intro: "Deux textes, mis à jour le 24 novembre 2026. Les valeurs entre crochets restent ouvertes à la discussion.",
+    tx_title: "Les textes", tx_intro: "Deux textes. Le projet d'acte a été mis à jour le 15 décembre 2026. Les valeurs entre crochets restent ouvertes à la discussion.",
     tx_act_h: "Projet d'acte délégué", tx_act_p: "Le règlement que la Commission européenne pourrait adopter dans le cadre du règlement écoconception (ESPR)\u00a0: trois formats communs, hauteur libre, tous matériaux.",
     tx_pre_h: "Proposition de résolution européenne", tx_pre_p: "Le texte qu'un député ou une sénatrice peut déposer pour demander au Gouvernement de porter le projet à Bruxelles.",
     tx_fr: "Lire en français (PDF)", tx_en: "Read in English (PDF)",
@@ -108,7 +108,7 @@ const T = {
   en: {
     title: "Common lids",
     brand: "Common lids",
-    tx_title: "The texts", tx_intro: "Two texts, updated on 24 November 2026. Values in square brackets remain open for discussion.",
+    tx_title: "The texts", tx_intro: "Two texts. The draft act was updated on 15 December 2026. Values in square brackets remain open for discussion.",
     tx_act_h: "Draft delegated act", tx_act_p: "The regulation the European Commission could adopt under the Ecodesign for Sustainable Products Regulation (ESPR): three common formats, free height, all materials.",
     tx_pre_h: "Draft European resolution", tx_pre_p: "The text a French MP or senator can table to ask the Government to carry the project to Brussels. French only.",
     tx_fr: "Lire en français (PDF)", tx_en: "Read in English (PDF)",
